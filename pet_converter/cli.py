@@ -5,8 +5,7 @@ from pet_converter.service import ConverterService, InvalidInputError, Side
 
 TITLE = "ЛАПКИ — конвертер единиц для питомцев"
 MENU = (
-    "1) вес  2) рост  3) температура  4) значение  5) из  6) в  7) поменять  "
-    "8) история  9) выход"
+    "1) вес  2) рост  3) температура  4) значение  5) из  6) в  7) поменять  8) история  9) выход"
 )
 UNIT_HINT = "(kg g lb oz cm m in ft c f)"
 CATEGORY_CHOICES = {"1": "weight", "2": "length", "3": "temperature"}

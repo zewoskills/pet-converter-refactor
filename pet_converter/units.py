@@ -70,9 +70,7 @@ CATEGORIES: dict[str, Category] = {
         "lb",
     ),
     "length": Category(
-        FactorConversion(
-            {"cm": 1, "m": CM_PER_METER, "in": CM_PER_INCH, "ft": CM_PER_FOOT}
-        ),
+        FactorConversion({"cm": 1, "m": CM_PER_METER, "in": CM_PER_INCH, "ft": CM_PER_FOOT}),
         "cm",
         "in",
     ),
